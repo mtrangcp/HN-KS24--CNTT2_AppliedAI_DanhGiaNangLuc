@@ -1,6 +1,8 @@
 # Bài làm Applied AI
 
-Họ tên, mã sinh viên, lớp: Người nộp bổ sung.
+Họ tên: Hà Thị Minh Trang
+Mã sinh viên:  
+Lớp: CNTT2.
 
 Repository cấu hình tại `origin`: `mtrangcp/HN-KS24--CNTT2_AppliedAI_DanhGiaNangLuc`.
 
