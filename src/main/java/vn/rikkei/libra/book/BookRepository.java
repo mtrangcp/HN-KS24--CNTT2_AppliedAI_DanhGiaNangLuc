@@ -11,7 +11,8 @@ public interface BookRepository extends JpaRepository<Book, Long> {
 
     /** genre, keyword null nghĩa là không lọc. */
     @Query("select b from Book b where (:genre is null or b.genre = :genre) "
-            + "and (:kw is null or b.title like concat('%', :kw, '%'))")
+            + "and (:kw is null or locate(lower(:kw), lower(b.title)) > 0 "
+            + "or locate(lower(:kw), lower(b.author)) > 0)")
     Page<Book> search(@Param("genre") String genre, @Param("kw") String keyword, Pageable pageable);
 
     List<Book> findByAvailableCopiesGreaterThanOrderByIdAsc(int min);
